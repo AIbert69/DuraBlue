@@ -1,0 +1,14 @@
+# DuraBlue Inc.
+# https://durablue.com/
+
+User-agent: *
+Allow: /
+
+# Don't index the checkout flow or the 404 page
+Disallow: /checkout.html
+Disallow: /404.html
+
+# Polite crawl delay for very aggressive bots
+Crawl-delay: 1
+
+Sitemap: https://durablue.com/sitemap.xml
