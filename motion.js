@@ -44,21 +44,13 @@
     '.ck-summary'
   ], { opacity: 0, y: 24 });
 
-  /* ===== Hero: stagger reveal on load + cinematic h1 mask wipe ===== */
-  const heroH1 = document.querySelector('.hero-h1');
-  if (heroH1) {
-    gsap.set(heroH1, { clipPath: 'inset(0 0 100% 0)' });
-  }
+  /* ===== Hero: stagger reveal on load ===== */
   const heroTl = gsap.timeline({ delay: 0.12 });
   heroTl
     .to('.hero-copy > *', {
       opacity: 1, y: 0,
       duration: 0.9, stagger: 0.09, ease: 'power3.out'
     })
-    .to(heroH1, {
-      clipPath: 'inset(0 0 0% 0)',
-      duration: 1.1, ease: 'power3.out'
-    }, '-=0.85')
     .to('.hero-badge', {
       opacity: 1, y: 0,
       duration: 0.7, stagger: 0.1, ease: 'power2.out'
